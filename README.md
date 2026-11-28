@@ -32,14 +32,6 @@ Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
   <img src="./icip-badge.png" alt="OPSWAT ICIP Badge" width="150"/>
 </a>
 
-<br>
-
-<b>Introduction to Critical Infrastructure Protection</b>
-
-<br>
-
-OPSWAT
-
 </div>
 
 <br>
@@ -72,11 +64,6 @@ OPSWAT
 </table>
 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=aroravansh-cyber&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=FFFFFF&hide_border=true&custom_title=Contribution%20Activity">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aroravansh-cyber&bg_color=FFFFFF&color=000000&line=000000&point=000000&area=true&area_color=000000&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub activity graph" width="860" />
-</picture>
 
 </div>
 
