@@ -57,6 +57,14 @@
 
 <br>
 
+<h2 align="center">GitHub Streak</h2>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=aroravansh-cyber&theme=transparent&hide_border=true&border_radius=10&ring=737373&fire=525252&currStreakLabel=262626" alt="GitHub streak stats" />
+</div>
+
+<br>
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=737373&center=true&vCenter=true&width=500&lines=Learn.+Build.+Secure." alt="Tagline" />
