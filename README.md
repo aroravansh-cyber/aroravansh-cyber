@@ -78,8 +78,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=737373&center=true&vCenter=true&width=500&lines=Learn.+Build.+Secure." alt="Tagline" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:A3A3A3,30:525252,65:1F1F1F,100:000000&height=110&section=footer">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:525252,35:A3A3A3,70:E5E5E5,100:FFFFFF&height=110&section=footer" alt="Footer" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,40:E5E5E5,75:A3A3A3,100:525252&height=110&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,40:E5E5E5,75:A3A3A3,100:525252&height=110&section=footer" alt="Footer" />
 </picture>
 
 </div>
