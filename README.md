@@ -1,7 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:1F1F1F,75:525252,100:A3A3A3&height=220&section=header&text=Vansh%20Arora&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=CYBERSECURITY%20%7C%20AI%20SECURITY%20%7C%20ETHICAL%20HACKING&descAlignY=58&descSize=16&descColor=D4D4D4">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,40:E5E5E5,75:A3A3A3,100:525252&height=220&section=header&text=Vansh%20Arora&fontSize=54&fontColor=000000&fontAlignY=36&desc=CYBERSECURITY%20%7C%20AI%20SECURITY%20%7C%20ETHICAL%20HACKING&descAlignY=58&descSize=16&descColor=262626" alt="Vansh Arora banner" />
 </picture>
 
@@ -18,12 +16,6 @@
 </div>
 
 <br>
-
-<h2 align="center">Certifications</h2>
-
-<p align="center">
-Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
-<br><br>
 
 <a href="https://www.credly.com/badges/baa647c9-3f55-4ea8-a11c-2ed1f9cc9854/public_url">
 <img src="./icip-badge.png" alt="OPSWAT Credly Badge" width="150"/>
@@ -61,20 +53,6 @@ Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
   <img src="https://img.shields.io/badge/Hack_The_Box-Academy-262626?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box Academy" />
 </a>
 
-</div>
-
-<br>
-
-<h2 align="center">GitHub Activity</h2>
-
-<div align="center">
-  <a href="https://github.com/aroravansh-cyber">
-    <img
-      src="https://github-readme-activity-graph.vercel.app/graph?username=aroravansh-cyber&theme=github-compact&hide_border=true&area=true"
-      alt="Vansh Arora's GitHub activity graph"
-      width="100%"
-    />
-  </a>
 </div>
 
 <br>
