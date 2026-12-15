@@ -22,11 +22,6 @@
 
 <br>
 
-<a href="https://www.credly.com/badges/baa647c9-3f55-4ea8-a11c-2ed1f9cc9854/public_url">
-<img src="./icip-badge.png" alt="OPSWAT Credly Badge" width="150"/>
-</a>
-</p>
-
 <h2 align="center">Practice and Labs</h2>
 
 <div align="center">
