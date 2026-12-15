@@ -13,6 +13,13 @@
 <a href="https://tryhackme.com/p/aroravansh.cyber"><img src="https://img.shields.io/badge/TryHackMe-Profile-262626?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
 <a href="https://leetcode.com/u/aroravansh-cyber"><img src="https://img.shields.io/badge/LeetCode-Profile-262626?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 
+<br><br>
+
+<a href="https://github.com/aroravansh-cyber"><img src="https://komarev.com/ghpvc/?username=aroravansh-cyber&style=for-the-badge&color=737373&label=PROFILE+VIEWS" alt="Profile views" /></a>
+<a href="https://github.com/aroravansh-cyber?tab=followers"><img src="https://img.shields.io/github/followers/aroravansh-cyber?style=for-the-badge&label=FOLLOWERS&labelColor=262626&color=737373&logo=github&logoColor=white" alt="GitHub followers" /></a>
+<a href="https://github.com/aroravansh-cyber/aroravansh-cyber"><img src="https://img.shields.io/github/stars/aroravansh-cyber/aroravansh-cyber?style=for-the-badge&label=PROFILE+STARS&labelColor=262626&color=737373&logo=github&logoColor=white" alt="Profile repository stars" /></a>
+<a href="https://github.com/aroravansh-cyber"><img src="https://img.shields.io/badge/Favorite%20Language-Python-737373?style=for-the-badge&labelColor=262626&logo=python&logoColor=white" alt="Favorite language: Python" /></a>
+
 </div>
 
 <br>
