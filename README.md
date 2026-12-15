@@ -17,8 +17,6 @@
 
 <a href="https://github.com/aroravansh-cyber"><img src="https://komarev.com/ghpvc/?username=aroravansh-cyber&style=for-the-badge&color=737373&label=PROFILE+VIEWS" alt="Profile views" /></a>
 <a href="https://github.com/aroravansh-cyber?tab=followers"><img src="https://img.shields.io/github/followers/aroravansh-cyber?style=for-the-badge&label=FOLLOWERS&labelColor=262626&color=737373&logo=github&logoColor=white" alt="GitHub followers" /></a>
-<a href="https://github.com/aroravansh-cyber/aroravansh-cyber"><img src="https://img.shields.io/github/stars/aroravansh-cyber/aroravansh-cyber?style=for-the-badge&label=PROFILE+STARS&labelColor=262626&color=737373&logo=github&logoColor=white" alt="Profile repository stars" /></a>
-<a href="https://github.com/aroravansh-cyber"><img src="https://img.shields.io/badge/Favorite%20Language-Python-737373?style=for-the-badge&labelColor=262626&logo=python&logoColor=white" alt="Favorite language: Python" /></a>
 
 </div>
 
@@ -67,7 +65,10 @@
 <h2 align="center">GitHub Streak</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=aroravansh-cyber&theme=transparent&hide_border=true&border_radius=10&ring=737373&fire=525252&currStreakLabel=262626" alt="GitHub streak stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=aroravansh-cyber&theme=transparent&hide_border=true&border_radius=10&ring=E5E5E5&fire=FFFFFF&currStreakLabel=FFFFFF&currStreakNum=FFFFFF&sideLabels=E5E5E5&sideNums=FFFFFF&dates=A3A3A3&stroke=737373">
+    <img src="https://streak-stats.demolab.com?user=aroravansh-cyber&theme=transparent&hide_border=true&border_radius=10&ring=525252&fire=262626&currStreakLabel=262626&currStreakNum=262626&sideLabels=525252&sideNums=262626&dates=737373&stroke=A3A3A3" alt="GitHub streak stats" />
+  </picture>
 </div>
 
 <br>
