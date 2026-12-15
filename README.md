@@ -1,72 +1,95 @@
 <div align="center">
 
-# VANSH ARORA
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:1F1F1F,75:525252,100:A3A3A3&height=220&section=header&text=Vansh%20Arora&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=CYBERSECURITY%20%7C%20AI%20SECURITY%20%7C%20ETHICAL%20HACKING&descAlignY=58&descSize=16&descColor=D4D4D4">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,40:E5E5E5,75:A3A3A3,100:525252&height=220&section=header&text=Vansh%20Arora&fontSize=54&fontColor=000000&fontAlignY=36&desc=CYBERSECURITY%20%7C%20AI%20SECURITY%20%7C%20ETHICAL%20HACKING&descAlignY=58&descSize=16&descColor=262626" alt="Vansh Arora banner" />
+</picture>
 
-**Cybersecurity Engineering Student | Python Developer | Security Learner**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=737373&center=true&vCenter=true&width=750&lines=B.Tech+Cybersecurity+Student;Ethical+Hacking+%7C+Red+Teaming;AI+Security+%7C+LLM+Red+Teaming;Python+%7C+Linux+%7C+Security+Automation" alt="Typing animation" />
 
-[PORTFOLIO](https://vansh-arora-portfolio.netlify.app/) · [LINKEDIN](https://www.linkedin.com/in/aroravansh-cyber/) · [TRYHACKME](https://tryhackme.com/p/aroravansh.cyber) · [LEETCODE](https://leetcode.com/u/aroravansh-cyber/)
+<br><br>
+
+<a href="https://vansh-arora-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-262626?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/aroravansh-cyber"><img src="https://img.shields.io/badge/LinkedIn-Connect-262626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:arora.vansh.00123@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-262626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://tryhackme.com/p/aroravansh.cyber"><img src="https://img.shields.io/badge/TryHackMe-Profile-262626?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
+<a href="https://leetcode.com/u/aroravansh-cyber"><img src="https://img.shields.io/badge/LeetCode-Profile-262626?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 
 </div>
 
----
+<br>
 
-## About
-
-Cybersecurity engineering student focused on practical security, Python development, and defensive analysis. I build tools, complete hands-on labs, and document security learning projects.
-
-## Skills
-
-**Languages**  
-Python · C · C++ · Bash · JavaScript · HTML · CSS · SQL
-
-**Security**  
-Nmap · Burp Suite · Metasploit · Wireshark · Kali Linux · OSINT
-
-**Tools**  
-Linux · Git · GitHub · Docker · MySQL · VS Code
-
-## Featured Projects
-
-| Project | Description |
-|---|---|
-| [Cybersecurity Toolkit](https://github.com/aroravansh-cyber/Cybersecurity-toolkit) | Network scanning, reconnaissance, and security analysis tools. |
-| [IP Intelligence Tool](https://github.com/aroravansh-cyber/Python-Based-Network-Security-IP-Intelligence-Tool) | Network scanning and public IP intelligence. |
-| [Net-Pulse](https://github.com/aroravansh-cyber/Net-Pulse) | Network monitoring, IP resolution, and latency measurement. |
-| [ClueWell-Mail](https://github.com/aroravansh-cyber/ClueWell-Mail) | Rule-based phishing email detection and analysis. |
-| [Security Writeups](https://github.com/aroravansh-cyber/Security-Writeups) | Labs, CTF challenges, and vulnerability research. |
-| [LeetCode Solutions](https://github.com/aroravansh-cyber/leetcode) | DSA practice and LeetCode solutions. |
-
-## GitHub Activity
+<h2 align="center">Certifications</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aroravansh-cyber&show_icons=true&include_all_commits=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aroravansh-cyber&layout=compact&langs_count=8&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=FFFFFF" alt="Most-used languages" />
+Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
+<br><br>
+<a href="https://www.credly.com/badges/baa647c9-3f55-4ea8-a11c-2ed1f9cc9854/public_url">
+  <img src="./icip-badge.png" alt="OPSWAT Credly Badge" width="150"/>
+</a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/aroravansh-cyber?tab=overview">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=aroravansh-cyber&bg_color=000000&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=true&hide_title=true" alt="GitHub contribution graph" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/aroravansh-cyber?tab=overview"><strong>View Contribution Calendar</strong></a>
-</p>
-
-> The GitHub contribution calendar is the source of truth for streak and activity. Private contributions may require visibility to be enabled in GitHub settings.
-
-## Focus Areas
-
-- Network and web security
-- Penetration testing and vulnerability assessment
-- Digital forensics and OSINT
-- SIEM and SOC workflows
-- AI and LLM security
-
----
+<h2 align="center">Practice and Labs</h2>
 
 <div align="center">
 
-**Keep learning. Build responsibly. Stay secure.**
+<table>
+  <tr>
+    <th align="center" width="50%">LeetCode</th>
+    <th align="center" width="50%">TryHackMe</th>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://leetcode.com/u/aroravansh-cyber">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/aroravansh-cyber?theme=dark&font=Fira%20Code&ext=heatmap">
+          <img src="https://leetcard.jacoblin.cool/aroravansh-cyber?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="420"/>
+        </picture>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://tryhackme.com/p/aroravansh.cyber">
+        <img src="https://cdn-images.tryhackme.com/public-profile/aroravansh.cyber/badge-dark-54d0a088259c.png" alt="TryHackMe badge" width="360"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<a href="https://academy.hackthebox.com/">
+  <img src="https://img.shields.io/badge/Hack_The_Box-Academy-262626?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box Academy"/>
+</a>
+
+</div>
+
+<br>
+
+<h2 align="center">GitHub Activity</h2>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aroravansh-cyber&show_icons=true&hide_border=true&theme=dark">
+  <img src="https://github-readme-stats.vercel.app/api?username=aroravansh-cyber&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" width="49%"/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=aroravansh-cyber&hide_border=true&theme=dark">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aroravansh-cyber&hide_border=true&theme=default" alt="GitHub streak" width="49%"/>
+</picture>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=737373&center=true&vCenter=true&width=500&lines=Learn.+Build.+Secure." alt="Tagline"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:A3A3A3,30:525252,65:1F1F1F,100:000000&height=110&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:525252,35:A3A3A3,70:E5E5E5,100:FFFFFF&height=110&section=footer" alt="Footer"/>
+</picture>
 
 </div>
