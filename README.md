@@ -24,15 +24,15 @@
 <p align="center">
 Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
 <br><br>
+
 <a href="https://www.credly.com/badges/baa647c9-3f55-4ea8-a11c-2ed1f9cc9854/public_url">
-  <img src="./icip-badge.png" alt="OPSWAT Credly Badge" width="150"/>
+<img src="./icip-badge.png" alt="OPSWAT Credly Badge" width="150"/>
 </a>
 </p>
 
 <h2 align="center">Practice and Labs</h2>
 
 <div align="center">
-
 <table>
   <tr>
     <th align="center" width="50%">LeetCode</th>
@@ -41,15 +41,15 @@ Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
   <tr>
     <td align="center" valign="middle">
       <a href="https://leetcode.com/u/aroravansh-cyber">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/aroravansh-cyber?theme=dark&font=Fira%20Code&ext=heatmap">
-          <img src="https://leetcard.jacoblin.cool/aroravansh-cyber?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="420"/>
-        </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/aroravansh-cyber?theme=dark&font=Fira%20Code&ext=heatmap">
+        <img src="https://leetcard.jacoblin.cool/aroravansh-cyber?theme=light&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" width="420" />
+      </picture>
       </a>
     </td>
     <td align="center" valign="middle">
       <a href="https://tryhackme.com/p/aroravansh.cyber">
-        <img src="https://cdn-images.tryhackme.com/public-profile/aroravansh.cyber/badge-dark-54d0a088259c.png" alt="TryHackMe badge" width="360"/>
+        <img src="https://cdn-images.tryhackme.com/public-profile/aroravansh.cyber/badge-dark-54d0a088259c.png" alt="aroravansh.cyber's TryHackMe badge" width="360" />
       </a>
     </td>
   </tr>
@@ -58,7 +58,7 @@ Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
 <br>
 
 <a href="https://academy.hackthebox.com/">
-  <img src="https://img.shields.io/badge/Hack_The_Box-Academy-262626?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box Academy"/>
+  <img src="https://img.shields.io/badge/Hack_The_Box-Academy-262626?style=for-the-badge&logo=hackthebox&logoColor=white" alt="Hack The Box Academy" />
 </a>
 
 </div>
@@ -68,28 +68,24 @@ Google · IBM · University of Michigan · ISC2 · Red Hat · Edureka
 <h2 align="center">GitHub Activity</h2>
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=aroravansh-cyber&show_icons=true&hide_border=true&theme=dark">
-  <img src="https://github-readme-stats.vercel.app/api?username=aroravansh-cyber&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" width="49%"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=aroravansh-cyber&hide_border=true&theme=dark">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aroravansh-cyber&hide_border=true&theme=default" alt="GitHub streak" width="49%"/>
-</picture>
-
+  <a href="https://github.com/aroravansh-cyber">
+    <img
+      src="https://github-readme-activity-graph.vercel.app/graph?username=aroravansh-cyber&theme=github-compact&hide_border=true&area=true"
+      alt="Vansh Arora's GitHub activity graph"
+      width="100%"
+    />
+  </a>
 </div>
 
 <br>
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=737373&center=true&vCenter=true&width=500&lines=Learn.+Build.+Secure." alt="Tagline"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&color=737373&center=true&vCenter=true&width=500&lines=Learn.+Build.+Secure." alt="Tagline" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:A3A3A3,30:525252,65:1F1F1F,100:000000&height=110&section=footer">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:525252,35:A3A3A3,70:E5E5E5,100:FFFFFF&height=110&section=footer" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:525252,35:A3A3A3,70:E5E5E5,100:FFFFFF&height=110&section=footer" alt="Footer" />
 </picture>
 
 </div>
